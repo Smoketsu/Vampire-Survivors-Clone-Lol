@@ -1,0 +1,119 @@
+{
+ "name": "necropathy_close",
+ "render": [
+  1080,
+  1920
+ ],
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "lufs": -14,
+ "art_scale": 3,
+ "shots": [
+  {
+   "id": "s00",
+   "stage": "sanctum",
+   "seed": 3,
+   "start": 1060,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s01",
+   "stage": "olympus",
+   "seed": 5,
+   "start": 1029,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s02",
+   "stage": "kurogane",
+   "seed": 3,
+   "start": 1135,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s03",
+   "stage": "ravensmoor",
+   "seed": 4,
+   "start": 1090,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s04",
+   "stage": "burning_gate",
+   "seed": 6,
+   "start": 1085,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s05",
+   "stage": "last_day",
+   "seed": 6,
+   "start": 73,
+   "seconds": 2.4,
+   "extra": [
+    "--spawn=tyrant@50x3"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s06",
+   "stage": "liberty_heights",
+   "seed": 4,
+   "start": 68,
+   "seconds": 2.4,
+   "extra": [
+    "--spawn=blitz@55x2,aurora@55x2,nightjar@55x2,atlas@55x2"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s07",
+   "stage": "citadel",
+   "seed": 4,
+   "start": 330,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s08",
+   "stage": "crimson_march",
+   "seed": 5,
+   "start": 600,
+   "seconds": 2.4,
+   "extra": [
+    "--policy=summon",
+    "--classes=bone_hound",
+    "--passives=blood_scent"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s09",
+   "stage": "ark",
+   "seed": 4,
+   "start": 58,
+   "seconds": 2.4,
+   "extra": [
+    "--spells=bone_wall",
+    "--spawn=lumen_sentinel@40x8,prism@40x4,grey_drone@40x10"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s10",
+   "stage": "spire",
+   "seed": 3,
+   "start": 1090,
+   "seconds": 2.4,
+   "texts": []
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "root": "/home/user",
+ "bpm": 140,
+ "music": "Vampire-Survivors-Clone-Lol/assets/audio/music/liberty_heights.ogg",
+ "music_start": 13.714,
+ "shots": [
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 0.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "you don't fight",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 2.6999999999999997,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "you don't fight",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 190,
+     "from": 0.0
+    },
+    {
+     "text": "your horde does",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "gold",
+     "y": 312,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 0.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "45 bosses",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 5.1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 9.9,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 2.6999999999999997,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 7.499999999999999,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 12.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "15 acts",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 17.1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 21.9,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 19.5,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "24 summon classes",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_close.mp4",
+   "ss": 24.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 5.1,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 7.499999999999999,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 0.3,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "dim": 0.66,
+   "texts": [
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.5
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.9
+    }
+   ],
+   "logo": {
+    "file": "Vampire-Survivors-Clone-Lol/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   }
+  },
+  {
+   "src": "Vampire-Survivors-Clone-Lol/build/trailer/necropathy_wide.mp4",
+   "ss": 2.7,
+   "crop": [
+    0,
+    0,
+    1080,
+    1920
+   ],
+   "beats": 4,
+   "dim": 0.66,
+   "texts": [
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.0
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.0
+    }
+   ],
+   "logo": {
+    "file": "Vampire-Survivors-Clone-Lol/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "flash": false
+  }
+ ]
+}

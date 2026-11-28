@@ -1,0 +1,58 @@
+{
+ "name": "necropathy_wide",
+ "render": [
+  1080,
+  1920
+ ],
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "lufs": -14,
+ "art_scale": 2,
+ "shots": [
+  {
+   "id": "s00",
+   "stage": "crimson_march",
+   "seed": 8,
+   "start": 1080,
+   "seconds": 2.4,
+   "extra": [
+    "--policy=summon",
+    "--classes=bone_hound,abomination,gargoyle,frost_wraith",
+    "--passives=blood_scent,bone_plating,unholy_resilience,soul_recycling"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s01",
+   "stage": "crimson_march",
+   "seed": 8,
+   "start": 1160,
+   "seconds": 2.4,
+   "extra": [
+    "--policy=summon",
+    "--classes=bone_hound,abomination,gargoyle,frost_wraith",
+    "--passives=blood_scent,bone_plating,unholy_resilience,soul_recycling"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s02",
+   "stage": "graveyard",
+   "seed": 7,
+   "start": 960,
+   "seconds": 2.4,
+   "texts": []
+  },
+  {
+   "id": "s03",
+   "stage": "crimson_march",
+   "seed": 6,
+   "start": 1205,
+   "seconds": 2.4,
+   "texts": []
+  }
+ ]
+}

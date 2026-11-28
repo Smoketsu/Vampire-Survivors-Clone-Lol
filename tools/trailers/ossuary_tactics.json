@@ -1,0 +1,289 @@
+{
+ "root": "/home/user",
+ "bpm": 120,
+ "music": "Necropathy-Auto-Battler-/assets/audio/music/kurogane.ogg",
+ "music_start": 16.0,
+ "shots": [
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/seraphine.avi",
+   "ss": 1.2,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "place your undead",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 190,
+     "from": 0.0
+    },
+    {
+     "text": "they do the rest",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "teal",
+     "y": 312,
+     "from": 0.9
+    }
+   ]
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu.avi",
+     "ss": 1.5,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/carmilla.avi",
+     "ss": 1.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/hades.avi",
+     "ss": 1.4,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/gravejaw.avi",
+   "ss": 1.6,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/deus.avi",
+   "ss": 1.4,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/morningstar.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/vhalneth.avi",
+     "ss": 1.5,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/greenmother.avi",
+     "ss": 1.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 4,
+   "texts": [
+    {
+     "text": "15 acts",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 860,
+     "from": 0.0
+    },
+    {
+     "text": "45 bosses",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 1330,
+     "from": 0.5
+    }
+   ]
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/greenmother.avi",
+   "ss": 2.6,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/vhalneth.avi",
+   "ss": 1.5,
+   "crop": [
+    1400,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/gravejaw.avi",
+     "ss": 2.8,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/deus.avi",
+     "ss": 2.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/seraphine.avi",
+     "ss": 2.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "30 undead classes",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu.avi",
+   "ss": 3.2,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/morningstar.avi",
+   "ss": 1.3,
+   "crop": [
+    1250,
+    200,
+    540,
+    960
+   ],
+   "beats": 2
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/seraphine.avi",
+   "ss": 3.6,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 8,
+   "dim": 0.66,
+   "texts": [
+    {
+     "text": "Ossuary Tactics",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.5
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.9
+    }
+   ],
+   "logo": {
+    "file": "Necropathy-Auto-Battler-/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   }
+  }
+ ]
+}

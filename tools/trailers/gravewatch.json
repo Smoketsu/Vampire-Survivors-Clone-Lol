@@ -1,0 +1,227 @@
+{
+ "root": "/home/user",
+ "bpm": 132,
+ "music": "Tower-Defence-Necropathy/assets/audio/music/vigrid.ogg",
+ "music_start": 14.545,
+ "shots": [
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/sanctum.avi",
+   "ss": 33.0,
+   "fit": true,
+   "beats": 8,
+   "texts": [
+    {
+     "text": "tower defense",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "white",
+     "y": 250,
+     "from": 0.0
+    },
+    {
+     "text": "but every tower",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "gold",
+     "y": 372,
+     "from": 1.0
+    },
+    {
+     "text": "is undead",
+     "font": "jersey",
+     "size": 57,
+     "scale": 2,
+     "color": "gold",
+     "y": 494,
+     "from": 1.0
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/sanctum.avi",
+   "ss": 37.0,
+   "crop": [
+    2760,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    2200,
+    120
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/maelstrom.avi",
+   "ss": 25.0,
+   "crop": [
+    1100,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    1700,
+    120
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/pandemonium.avi",
+   "ss": 22.0,
+   "crop": [
+    200,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    700,
+    120
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "45 maps",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/maelstrom.avi",
+   "ss": 30.0,
+   "fit": true,
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/sanctum.avi",
+   "ss": 41.0,
+   "crop": [
+    400,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    1100,
+    120
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "30 towers",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/pandemonium.avi",
+   "ss": 30.0,
+   "crop": [
+    1700,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    2300,
+    120
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/maelstrom.avi",
+   "ss": 35.0,
+   "crop": [
+    1900,
+    120,
+    1080,
+    1920
+   ],
+   "pan": [
+    1400,
+    120
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "15 acts",
+     "font": "jersey",
+     "size": 57,
+     "scale": 3,
+     "color": "gold",
+     "y": 190,
+     "from": 0.0
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/pandemonium.avi",
+   "ss": 36.0,
+   "fit": true,
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/sanctum.avi",
+   "ss": 42.8,
+   "crop": [
+    2400,
+    120,
+    1080,
+    1920
+   ],
+   "beats": 8,
+   "dim": 0.66,
+   "texts": [
+    {
+     "text": "Gravewatch",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.5
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.9
+    }
+   ],
+   "logo": {
+    "file": "Tower-Defence-Necropathy/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   }
+  }
+ ]
+}
