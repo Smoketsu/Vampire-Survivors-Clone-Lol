@@ -7,3 +7,8 @@ add("2026-11-28", "a t-rex showed up in my necromancer game", 3, [
     ("great_plain", 5, 74, ["--spawn=tyrant@50x3"], "tyrants"),
     ("last_day", 4, 73, ["--spawn=tyrant@50x3"], "tyrants"),
     ("fern_basin", 4, 74, ["--spawn=tyrant@50x3"], "tyrants")])
+add("2026-11-29", "a giant wolf hunts my undead army", 3, [
+    ("vigrid", 4, 76, ["--spawn=fenrir@50x2"], "fenrir"),
+    ("valgard", 5, 76, ["--spawn=fenrir@50x2"], "fenrir"),
+    ("barrow_fields", 6, 77, ["--spawn=fenrir@50x2"], "fenrir"),
+    ("vigrid", 7, 77, ["--spawn=fenrir@50x2"], "fenrir")])
