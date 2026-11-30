@@ -12,3 +12,8 @@ add("2026-11-29", "a giant wolf hunts my undead army", 3, [
     ("valgard", 5, 76, ["--spawn=fenrir@50x2"], "fenrir"),
     ("barrow_fields", 6, 77, ["--spawn=fenrir@50x2"], "fenrir"),
     ("vigrid", 7, 77, ["--spawn=fenrir@50x2"], "fenrir")])
+add("2026-11-30", "biblically accurate angels hunt my undead army", 3, [
+    ("wheel_of_thrones", 4, 1050, [], "the Throne, a giant wheel of eyes (stage boss)"),
+    ("wheel_of_thrones", 6, 78, ["--spawn=ophan@50x10"], "ophanim (wheels of eyes)"),
+    ("wheel_of_thrones", 5, 1070, [], "the angel host under the Throne's light (the Throne itself at the frame's corner; seed 4 @1062 lost it entirely)"),
+    ("empyrean", 6, 78, ["--spawn=ophan@50x10"], "ophanim")])
