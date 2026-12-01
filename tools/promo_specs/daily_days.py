@@ -17,3 +17,8 @@ add("2026-11-30", "biblically accurate angels hunt my undead army", 3, [
     ("wheel_of_thrones", 6, 78, ["--spawn=ophan@50x10"], "ophanim (wheels of eyes)"),
     ("wheel_of_thrones", 5, 1070, [], "the angel host under the Throne's light (the Throne itself at the frame's corner; seed 4 @1062 lost it entirely)"),
     ("empyrean", 6, 78, ["--spawn=ophan@50x10"], "ophanim")])
+add("2026-12-01", "cerberus guards the underworld in my game", 3, [
+    ("underworld", 4, 76, ["--spawn=cerberus@50"], "cerberus"),
+    ("underworld", 6, 78, ["--spawn=cerberus@50"], "cerberus (he reaches the necromancer at ~78 s on this seed; seeds 5 and 7 kept him off screen)"),
+    ("underworld", 4, 82, ["--spawn=cerberus@50"], "cerberus, later in the same run"),
+    ("underworld", 4, 85, ["--spawn=cerberus@50"], "cerberus, later in the same run")])
