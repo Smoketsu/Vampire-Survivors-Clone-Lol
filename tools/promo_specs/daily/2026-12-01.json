@@ -11,7 +11,7 @@
  "fps": 30,
  "lufs": -14,
  "art_scale": 3,
- "cuts": 3,
+ "cuts": 2,
  "shots": [
   {
    "id": "s0",
@@ -70,8 +70,8 @@
   {
    "id": "s3",
    "stage": "underworld",
-   "seed": 4,
-   "start": 85,
+   "seed": 6,
+   "start": 84,
    "seconds": 3.0,
    "extra": [
     "--spawn=cerberus@50"

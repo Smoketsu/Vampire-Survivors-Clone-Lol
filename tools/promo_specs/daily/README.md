@@ -18,6 +18,9 @@ a solo dev's voice, ONE lowercase hook line for 2.2 s, clean gameplay, hard cuts
 6. **Check by eye**: read `storyboard.png`. Every shot must clearly show what the hook says, near the middle of the
    frame, with no drawing glitch. If not, change the start second / seed / spawn count and render again (a shot's
    subject usually reaches the necromancer 20-25 s after a `--spawn=`). Two or three passes are normal.
+   The storyboard samples the LONG cut: also look at a few frames of `DATE_tiktok.mp4` itself (the quick cut keeps
+   0.4-1.9 s of each later shot). Never give one run two back-to-back spans (start 82 and 85 with 3 s shots): the long
+   cut comes out short and every later cut lands in the wrong place. A weak last shot: lower `cuts` and leave it unused.
 7. **Caption**: append `DATE: caption` to `captions.txt` (style of `../batch2/captions.txt`: one lowercase line, one
    emoji, the same five hashtags).
 8. **Commit and push** `daily_days.py`, `daily/DATE.json` and `captions.txt` (never the video: `build/` is ignored).
