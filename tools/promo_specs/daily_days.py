@@ -22,3 +22,4 @@ add("2026-12-01", "cerberus guards the underworld in my game", 2, [
     ("underworld", 6, 78, ["--spawn=cerberus@50"], "cerberus (he reaches the necromancer at ~78 s on this seed; seeds 5 and 7 kept him off screen)"),
     ("underworld", 4, 82, ["--spawn=cerberus@50"], "cerberus, later in the same run"),
     ("underworld", 6, 84, ["--spawn=cerberus@50"], "dropped from the cut (cuts = 2): he is at the frame's edge by now. Never list two back-to-back spans of one run (82 and 85 here made the long cut a second short)")])
+# 2026-12-02 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs the greek gods", Achilles / Zeus / Ares in three bands; spec daily/2026-12-02.json, cut by tools/make_trailer.py; board "full" at strengths 6e6 / 1e7 / 8e6 for waves 220 / 230 / 225 gives 10 s fights)

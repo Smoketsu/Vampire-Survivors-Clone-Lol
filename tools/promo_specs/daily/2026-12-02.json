@@ -1,0 +1,217 @@
+{
+ "root": "/home/user",
+ "bpm": 104,
+ "music": "Necropathy-Auto-Battler-/assets/audio/music/olympus.ogg",
+ "music_start": 18.46,
+ "shots": [
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/achilles.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/zeus.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/ares.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "my skeletons vs",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 250,
+     "from": 0.0,
+     "to": 2.2
+    },
+    {
+     "text": "the greek gods",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 334,
+     "from": 0.0,
+     "to": 2.2
+    }
+   ]
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/achilles.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/zeus.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/ares.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/achilles.avi",
+     "ss": 6.0,
+     "crop": [
+      440,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/zeus.avi",
+     "ss": 6.0,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/ares.avi",
+     "ss": 6.0,
+     "crop": [
+      440,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/achilles.avi",
+     "ss": 8.3,
+     "crop": [
+      440,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/zeus.avi",
+     "ss": 8.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/ares.avi",
+     "ss": 8.3,
+     "crop": [
+      440,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/zeus.avi",
+   "ss": 4.0,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 5,
+   "dim": 0.66,
+   "logo": {
+    "file": "Necropathy-Auto-Battler-/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Ossuary Tactics",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}
