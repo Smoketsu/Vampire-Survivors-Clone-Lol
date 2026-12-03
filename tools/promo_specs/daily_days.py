@@ -23,3 +23,8 @@ add("2026-12-01", "cerberus guards the underworld in my game", 2, [
     ("underworld", 4, 82, ["--spawn=cerberus@50"], "cerberus, later in the same run"),
     ("underworld", 6, 84, ["--spawn=cerberus@50"], "dropped from the cut (cuts = 2): he is at the frame's edge by now. Never list two back-to-back spans of one run (82 and 85 here made the long cut a second short)")])
 # 2026-12-02 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs the greek gods", Achilles / Zeus / Ares in three bands; spec daily/2026-12-02.json, cut by tools/make_trailer.py; board "full" at strengths 6e6 / 1e7 / 8e6 for waves 220 / 230 / 225 gives 10 s fights)
+add("2026-12-03", "the army sent tanks after my undead", 3, [
+    ("fort_kessler", 4, 72, ["--spawn=tank@50x2,attack_helicopter@50x2"], "a tank beside the necromancer"),
+    ("fort_kessler", 6, 72, ["--spawn=tank@50x2,attack_helicopter@50x2"], "two tanks and an attack helicopter (seeds 5 and 7 kept the tanks at the frame's edge)"),
+    ("fort_kessler", 4, 78, ["--spawn=tank@50x2,attack_helicopter@50x2"], "later in the same run"),
+    ("fort_kessler", 6, 78, ["--spawn=tank@50x2,attack_helicopter@50x2"], "later in the same run")])
