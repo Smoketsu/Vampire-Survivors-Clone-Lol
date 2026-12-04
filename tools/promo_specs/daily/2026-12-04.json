@@ -1,0 +1,108 @@
+{
+ "name": "2026-12-04",
+ "render": [
+  1080,
+  1920
+ ],
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "lufs": -14,
+ "art_scale": 3,
+ "cuts": 3,
+ "shots": [
+  {
+   "id": "s0",
+   "stage": "province",
+   "seed": 5,
+   "start": 74,
+   "seconds": 3.0,
+   "extra": [
+    "--spawn=oni@50x4,shuten_doji@50"
+   ],
+   "texts": [
+    {
+     "text": "the oni came for my skeletons",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 250,
+     "from": 0.0,
+     "to": 2.2
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "stage": "kurogane",
+   "seed": 6,
+   "start": 74,
+   "seconds": 3.0,
+   "extra": [
+    "--spawn=oni@50x4,shuten_doji@50"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s2",
+   "stage": "sun_road",
+   "seed": 7,
+   "start": 74,
+   "seconds": 3.0,
+   "extra": [
+    "--spawn=oni@50x4,shuten_doji@50"
+   ],
+   "texts": []
+  },
+  {
+   "id": "s3",
+   "stage": "province",
+   "seed": 5,
+   "start": 80,
+   "seconds": 3.0,
+   "extra": [
+    "--spawn=oni@50x4,shuten_doji@50"
+   ],
+   "texts": []
+  },
+  {
+   "id": "end",
+   "stage": "graveyard",
+   "seed": 3,
+   "start": 900,
+   "seconds": 3.2,
+   "dim": 0.6,
+   "logo": {
+    "y": 520,
+    "scale": 3,
+    "from": 0.0,
+    "to": 3.2
+   },
+   "texts": [
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 960,
+     "from": 0.3,
+     "to": 3.2
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1044,
+     "from": 0.7,
+     "to": 3.2
+    }
+   ]
+  }
+ ]
+}

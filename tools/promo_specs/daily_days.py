@@ -28,3 +28,8 @@ add("2026-12-03", "the army sent tanks after my undead", 3, [
     ("fort_kessler", 6, 72, ["--spawn=tank@50x2,attack_helicopter@50x2"], "two tanks and an attack helicopter (seeds 5 and 7 kept the tanks at the frame's edge)"),
     ("fort_kessler", 4, 78, ["--spawn=tank@50x2,attack_helicopter@50x2"], "later in the same run"),
     ("fort_kessler", 6, 78, ["--spawn=tank@50x2,attack_helicopter@50x2"], "later in the same run")])
+add("2026-12-04", "the oni came for my skeletons", 3, [
+    ("province", 5, 74, ["--spawn=oni@50x4,shuten_doji@50"], "a column of oni and Shuten-doji (seed 4 showed only samurai)"),
+    ("kurogane", 6, 74, ["--spawn=oni@50x4,shuten_doji@50"], "oni"),
+    ("sun_road", 7, 74, ["--spawn=oni@50x4,shuten_doji@50"], "oni and Shuten-doji"),
+    ("province", 5, 80, ["--spawn=oni@50x4,shuten_doji@50"], "later in the first run")])
