@@ -1,0 +1,130 @@
+{
+ "root": "/home/user",
+ "bpm": 108,
+ "music": "Tower-Defence-Necropathy/assets/audio/music/ark.ogg",
+ "music_start": 17.778,
+ "shots": [
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 14.4,
+   "fit": true,
+   "beats": 4,
+   "texts": [
+    {
+     "text": "tower defense but",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 330,
+     "from": 0.0,
+     "to": 2.2
+    },
+    {
+     "text": "aliens abduct your towers",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 414,
+     "from": 0.0,
+     "to": 2.2
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 14.6,
+   "crop": [
+    1010,
+    60,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 18.0,
+   "crop": [
+    1700,
+    200,
+    540,
+    960
+   ],
+   "beats": 4,
+   "pan": [
+    2020,
+    200
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 28.0,
+   "crop": [
+    1400,
+    480,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 32.0,
+   "crop": [
+    230,
+    300,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/ark2x.avi",
+   "ss": 36.0,
+   "crop": [
+    1500,
+    240,
+    540,
+    960
+   ],
+   "beats": 6,
+   "dim": 0.66,
+   "logo": {
+    "file": "Tower-Defence-Necropathy/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Gravewatch",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}

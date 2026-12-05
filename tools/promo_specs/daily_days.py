@@ -33,3 +33,4 @@ add("2026-12-04", "the oni came for my skeletons", 3, [
     ("kurogane", 6, 74, ["--spawn=oni@50x4,shuten_doji@50"], "oni"),
     ("sun_road", 7, 74, ["--spawn=oni@50x4,shuten_doji@50"], "oni and Shuten-doji"),
     ("province", 5, 80, ["--spawn=oni@50x4,shuten_doji@50"], "later in the first run")])
+# 2026-12-05 (spin-off, not an add(): Gravewatch, "tower defense but aliens abduct your towers", the Ark map at 2x from wave 10; spec daily/2026-12-05.json, cut by tools/make_trailer.py)
