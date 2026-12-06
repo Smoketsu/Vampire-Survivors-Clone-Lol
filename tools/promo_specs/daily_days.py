@@ -34,3 +34,8 @@ add("2026-12-04", "the oni came for my skeletons", 3, [
     ("sun_road", 7, 74, ["--spawn=oni@50x4,shuten_doji@50"], "oni and Shuten-doji"),
     ("province", 5, 80, ["--spawn=oni@50x4,shuten_doji@50"], "later in the first run")])
 # 2026-12-05 (spin-off, not an add(): Gravewatch, "tower defense but aliens abduct your towers", the Ark map at 2x from wave 10; spec daily/2026-12-05.json, cut by tools/make_trailer.py)
+add("2026-12-06", "frost giants and fire giants in the same fight", 3, [
+    ("barrow_fields", 7, 74, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "both kinds beside the necromancer"),
+    ("vigrid", 4, 79, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "frost giants and fire giants (at 74 they were still at the frame's edge)"),
+    ("valgard", 6, 79, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "fire giants"),
+    ("vigrid", 5, 80, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "frost giants and fire giants")])
