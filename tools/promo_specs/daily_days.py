@@ -39,3 +39,8 @@ add("2026-12-06", "frost giants and fire giants in the same fight", 3, [
     ("vigrid", 4, 79, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "frost giants and fire giants (at 74 they were still at the frame's edge)"),
     ("valgard", 6, 79, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "fire giants"),
     ("vigrid", 5, 80, ["--spawn=frost_giant@50x3,muspel_giant@50x2"], "frost giants and fire giants")])
+add("2026-12-07", "a giant vampire bat hunts my skeletons", 3, [
+    ("castle_sanguis", 6, 76, ["--spawn=chiropteran_king@50"], "the Chiropteran King (seeds 4 and 5 never brought him into frame)"),
+    ("castle_sanguis", 7, 76, ["--spawn=chiropteran_king@50"], "the Chiropteran King"),
+    ("castle_sanguis", 6, 81, ["--spawn=chiropteran_king@50"], "later in the same run"),
+    ("castle_sanguis", 7, 81, ["--spawn=chiropteran_king@50"], "later in the same run")])
