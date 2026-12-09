@@ -164,6 +164,7 @@
     border: 1px solid var(--line); padding: 6px 8px;
   }
   .more { margin-top: 10px; background: var(--panel-2); border: 0; padding: 6px 16px; cursor: pointer; min-height: 36px; }
+  .tag.newr { background: var(--accent, #2a7); color: #fff; }
   .empty-filter { display: none; color: var(--ink-dim); margin-top: 24px; }
   .empty-filter.on { display: block; }
   @media (max-width: 520px) {
@@ -192,6 +193,7 @@
       <button type="button" class="chip" data-f="left" aria-pressed="false">Left</button>
       <button type="button" class="chip" data-f="ok" aria-pressed="false">OK</button>
       <button type="button" class="chip" data-f="change" aria-pressed="false">Change</button>
+      <button type="button" class="chip" data-f="new" aria-pressed="false" title="Entries added since the first round">New</button>
     </div>
   </div>
   <nav id="nav" aria-label="Categories"></nav>
@@ -211,13 +213,15 @@
   // Rows shown per category before a "Show more" button (keeps the DOM light).
   const CHUNK = 120;
   // Every entry as an object, in page order.
-  const rows = DATA.rows.map(a => ({ id: a[0], c: a[1], g: a[2], x: a[3], f: a[4], l: a[5], t: a[6], k: a[7], o: a[8] || null, s: null }));
+  const rows = DATA.rows.map(a => ({ id: a[0], c: a[1], g: a[2], x: a[3], f: a[4], l: a[5], t: a[6], k: a[7], o: a[8] || null, n: a[9] === 1, s: null }));
   // Entries by id.
   const byId = new Map(rows.map(r => [r.id, r]));
   // Entry indexes per category.
   const byCat = DATA.cats.map(() => []);
   rows.forEach(r => byCat[r.c].push(r));
   const TOTAL = rows.length;
+  // Round-1 ids whose entry was renumbered since (old id -> current id); their marks show on the new entry.
+  const ALIAS = DATA.alias || {};
   // Latest saved review per id: {verdict, note, at, by}.
   const reviews = new Map();
   // The current verdict filter: all | left | ok | change.
@@ -246,7 +250,8 @@
 
   const verdictOf = id => { const r = reviews.get(id); return r && r.verdict ? r.verdict : ""; };
   function matches(r) {
-    if (filter !== "all") {
+    if (filter === "new") { if (!r.n) return false; }
+    else if (filter !== "all") {
       const v = verdictOf(r.id);
       if (filter === "left" ? v : v !== filter) return false;
     }
@@ -264,6 +269,7 @@
     let h = '<article class="row" data-id="' + r.id + '" data-v="' + v + '">';
     h += '<p class="txt">' + textHTML(r.t) + "</p>";
     h += '<p class="meta">' + esc(r.x) + " · " + esc(r.f) + ":" + r.l;
+    if (r.n) h += '<span class="tag newr" title="Added since the first round">new</span>';
     if (r.k === "unsure") h += '<span class="tag unsure" title="The scan could not tell if the player sees this">unsure</span>';
     else if (r.k === "template") h += '<span class="tag template">template</span>';
     if (r.o) h += ' · <button type="button" class="also">+' + r.o.length + " other place" + (r.o.length > 1 ? "s" : "") + "</button>";
@@ -510,7 +516,7 @@
     db.collection(COLLECTION).onSnapshot(snap => {
       snap.docChanges().forEach(ch => {
         if (ch.type === "removed") reviews.delete(ch.doc.id);
-        else reviews.set(ch.doc.id, ch.doc.data());
+        else reviews.set(ALIAS[ch.doc.id] && !byId.has(ch.doc.id) ? ALIAS[ch.doc.id] : ch.doc.id, ch.doc.data());
       });
       repaint();
     }, err => {

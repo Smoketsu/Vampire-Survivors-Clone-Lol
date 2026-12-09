@@ -21,12 +21,25 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 STRINGS = os.path.join(ROOT, "docs", "text_review", "strings.json")
 TEMPLATE = os.path.join(HERE, "text_review_template.html")
 OUT = os.path.join(ROOT, "docs", "text_review", "text_review.html")
+OLD_STRINGS = os.path.join(ROOT, "docs", "text_review", "round1_ids.json")  # The round-1 entry ids and texts (frozen), to flag new entries and map renumbered ones.
 COLLECTION = "text_review_r1"  # The db collection this round's marks are saved in.
 MAX_BYTES = 3 * 1024 * 1024  # The page must stay under this size.
 
 
 def main() -> int:
     entries = json.load(open(STRINGS, encoding="utf-8"))
+    old = json.load(open(OLD_STRINGS, encoding="utf-8"))  # {id: text} as reviewed in round 1.
+    new_ids = {e["id"] for e in entries}
+    by_text: dict[str, list[str]] = {}
+    for e in entries:
+        by_text.setdefault(e["text"], []).append(e["id"])
+    # An id that vanished but whose text still exists exactly once in the same file stem family keeps its mark.
+    alias = {}
+    for oid, text in old.items():
+        if oid not in new_ids:
+            cand = [i for i in by_text.get(text, []) if i.split("_")[0] == oid.split("_")[0]]
+            if len(cand) == 1:
+                alias[oid] = cand[0]
     cats: list[str] = []
     rows = []
     for e in entries:
@@ -37,8 +50,8 @@ def main() -> int:
             # The first context is the entry's own; list the rest.
             others = [[c["context"], c["file"], c["line"]] for c in e["contexts"][1:]]
         rows.append([e["id"], cats.index(e["category"]), e["group"], e["context"], e["file"], e["line"],
-                     e["text"], e["kind"], others])
-    data = {"collection": COLLECTION, "cats": cats, "rows": rows}
+                     e["text"], e["kind"], others, 0 if e["id"] in old or e["id"] in alias.values() else 1])
+    data = {"collection": COLLECTION, "cats": cats, "rows": rows, "alias": alias}
     # "</" and the line separators must not end the script block early.
     blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     blob = blob.replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
