@@ -1,0 +1,101 @@
+{
+ "_about": "Marks from the text_review_r1 collection removed in Dec 2026 because their entry left the page: the id vanished in the reorder (epilogue parts renumbered) or the text is gone from the game (docs/text_review/excluded.json). Verdict, note, time (ms) and reviewer id as saved.",
+ "marks": {
+  "confirm_data_ConfirmData_REFUND_0": {
+   "at": 1793374816247,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "gone from the game: unread constant: no game code reads it (the Ossuary keeps its own Refund all dialog, OssuaryUiData)",
+   "text": "Refund All?"
+  },
+  "confirm_data_ConfirmData_REFUND_1": {
+   "at": 1793374820443,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "gone from the game: unread constant: no game code reads it (the Ossuary keeps its own Refund all dialog, OssuaryUiData)",
+   "text": "Every upgrade returns to tier 0 and %d Soul Ash comes back."
+  },
+  "epilogue_data_EpilogueData_ACT3_PART_act": {
+   "at": 1793367127287,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_ACT4_PART_act": {
+   "at": 1793373955317,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_ACT5_PART_act": {
+   "at": 1793374198309,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_ACT5_PART_lines_0": {
+   "at": 1793374334196,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "Their enemies lay beaten before them, but the hunger of the dead can never be sated. The Sun Goddess across the eastern sea had sees the threat, and prepares her shogun.",
+   "verdict": "change",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_PARTS_0_act": {
+   "at": 1793365684792,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_PARTS_0_lines_2": {
+   "at": 1793366426631,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "The sea began to call to the Necromancer. His eyes alight, he gazes toward his next prey.",
+   "verdict": "change",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_PARTS_1_act": {
+   "at": 1793366426635,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "epilogue_data_EpilogueData_PARTS_1_lines_3": {
+   "at": 1793367122202,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "id no longer exists (epilogue parts renumbered)"
+  },
+  "settings_settings_ACTION_LABELS_dash": {
+   "at": 1793374782137,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "gone from the game: unread constant: no game code reads it (the rebind rows take their labels from elsewhere)",
+   "text": "Grave Step (dash)"
+  },
+  "settings_settings_ACTION_LABELS_toggle_aim": {
+   "at": 1793374756497,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "Aiming Style",
+   "verdict": "change",
+   "why_removed": "gone from the game: unread constant: no game code reads it (the rebind rows take their labels from elsewhere)",
+   "text": "Shadow Bolt aim"
+  },
+  "settings_settings_ACTION_LABELS_ultimate": {
+   "at": 1793374785132,
+   "by": "u_9SaCUxgJdmAFQ3W8ecYYRQ",
+   "note": "",
+   "verdict": "ok",
+   "why_removed": "gone from the game: unread constant: no game code reads it (the rebind rows take their labels from elsewhere)",
+   "text": "Dread Rally (ultimate)"
+  }
+ }
+}

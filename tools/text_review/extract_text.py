@@ -162,6 +162,31 @@ BUTTON_WORDS = {"Back", "Claim", "Skip", "Cancel", "Copy", "Done", "Leave", "Sel
                 "Rebind", "Standard", "Feedback", "Refund", "Wear", "Worn", "Free", "OK", "Ok", "Close", "Confirm"}
 # Exact texts that sit in player-looking code but only feed autotest summaries.
 EXCLUDE_TEXTS = {"relics %s | offering %s"}
+# Text the current game no longer shows (owner request "remove anything that's already gone from the game", Dec 2026):
+# (regex on an entry's context, reason). Each was checked by grepping scripts/ and scenes/ for its readers. An entry is
+# left out only when EVERY one of its contexts matches, after the dedupe, so the survivors keep their ids. The left-out
+# entries are listed in docs/text_review/excluded.json (id -> reason, text) on every run.
+_UNREAD = "unread constant: no game code reads it"
+_UNREAD_FIELD = "unread field: no game code reads this field of the row"
+RETIRED_CONTEXTS = [
+    (r"^settings\.ACTION_LABELS\b", _UNREAD + " (the rebind rows take their labels from elsewhere)"),
+    (r"^ConcordRulesData\.RACE_NAMES\b", _UNREAD + " (the Codex headers come from CodexData)"),
+    (r"^HyperData\.UNLOCK_BANNER$", _UNREAD + " (the end screen writes its own Hyper unlock line)"),
+    (r"^MasteryUiData\.TAB_TITLE$", _UNREAD + " (only tools/ossuary_check.gd; the tab reads OssuaryUiData.TAB_NAMES)"),
+    (r"^RelicUiData\.(BORROWED_TAG|NO_OFFERING|EMPTY)$", _UNREAD),
+    (r"^VictoryData\.HL_EVOLUTION$", _UNREAD),
+    (r"^WildRulesData\.SEASON_NAMES\b", _UNREAD + " (the seasons are announced by SEASON_BANNERS)"),
+    (r"^EpilogueData\.TITLE$", _UNREAD),
+    (r"^ConfirmData\.REFUND\b", _UNREAD + " (the Ossuary keeps its own Refund all dialog, OssuaryUiData)"),
+    (r"^SongData\.TITLES\b", _UNREAD + " (song titles are never shown; Sfx reads only SongData.LOOPS)"),
+    (r"^StanceData\.STANCES\b.*\.(display_name|description)$", _UNREAD_FIELD + " (the Bone Ring is the only formation: "
+     "no stance bar, banner or picker shows its name)"),
+    (r"^MetaData\.TREES\b.*\.improves$", _UNREAD_FIELD),
+    (r"^PowerupData\.POWERUPS\b.*\.description$", _UNREAD_FIELD + " (a pickup shows no banner)"),
+    (r"^UltimateData\.ULTIMATES\b.*\.tagline$", _UNREAD_FIELD + " (the picker shows short, pick and description)"),
+    (r'^CourtRulesData\.BLOOD_MOON\["set_banner"\]$', _UNREAD_FIELD + " (the Blood Moon shows only warn and rise)"),
+    (r"^ShogunateRulesData\.PHASE_NAMES\b", "autotest only: a stat key and the Sun Road report line"),
+]
 # Calls whose string arguments are never shown.
 DEBUG_CALLS = {"print", "push_error", "push_warning", "assert", "printerr", "print_rich", "prints", "printt",
                "print_debug", "print_verbose", "push_error_once", "assert_true", "assert_eq"}
@@ -586,6 +611,28 @@ def dedupe(entries: list[dict]) -> list[dict]:
     return out
 
 
+def retired_reason(context: str) -> str:
+    """The RETIRED_CONTEXTS reason for one context, or "" when the game still shows it."""
+    for pat, reason in RETIRED_CONTEXTS:
+        if re.search(pat, context):
+            return reason
+    return ""
+
+
+def drop_retired(entries: list[dict]) -> tuple[list[dict], dict]:
+    """Split off the entries whose every context is retired; returns (kept, {id: {reason, text, context}})."""
+    kept: list[dict] = []
+    excluded: dict = {}
+    for e in entries:
+        ctxs = [c["context"] for c in e.get("contexts", [])] or [e["context"]]
+        reasons = [retired_reason(c) for c in ctxs]
+        if all(reasons):
+            excluded[e["id"]] = {"reason": reasons[0], "text": e["text"], "context": e["context"], "file": e["file"]}
+        else:
+            kept.append(e)
+    return kept, excluded
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--audit", action="store_true", help="print drop reasons and silent files")
@@ -602,6 +649,7 @@ def main() -> int:
         per_file[w["file"]] += 1
     entries += web
     entries = dedupe(entries)
+    entries, excluded = drop_retired(entries)
     order = {c: i for i, c in enumerate(CATEGORIES)}
     # Stable: category, then group in first-seen order, then source order.
     group_rank: dict = {}
@@ -615,13 +663,16 @@ def main() -> int:
     with open(os.path.join(OUT_DIR, "strings.json"), "w", encoding="utf-8") as fh:
         json.dump(entries, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
+    with open(os.path.join(OUT_DIR, "excluded.json"), "w", encoding="utf-8") as fh:
+        json.dump(excluded, fh, ensure_ascii=False, indent=1)
+        fh.write("\n")
     if args.dropped:
         dropped.sort(key=lambda d: (d["file"], d["line"]))
         with open(os.path.join(OUT_DIR, "dropped.json"), "w", encoding="utf-8") as fh:
             json.dump(dropped, fh, ensure_ascii=False, indent=1)
             fh.write("\n")
     # Summary.
-    print(f"entries: {len(entries)}")
+    print(f"entries: {len(entries)}  (left out as gone from the game: {len(excluded)})")
     per_cat = collections.Counter(e["category"] for e in entries)
     for c in CATEGORIES:
         print(f"  {per_cat[c]:5d}  {c}")

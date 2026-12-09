@@ -1262,16 +1262,6 @@
   "kind": "name"
  },
  {
-  "id": "epilogue_data_EpilogueData_TITLE",
-  "category": "Story & epilogue",
-  "group": "Epilogue · Title",
-  "context": "EpilogueData.TITLE",
-  "file": "scripts/data/epilogue_data.gd",
-  "line": 436,
-  "text": "Epilogue",
-  "kind": "name"
- },
- {
   "id": "epilogue_data_finale_boss_name_1",
   "category": "Story & epilogue",
   "group": "Epilogue",
@@ -40679,16 +40669,6 @@
   "kind": "name"
  },
  {
-  "id": "ultimate_data_UltimateData_ULTIMATES_dread_rally_tagline",
-  "category": "Spells",
-  "group": "Dread Rally",
-  "context": "UltimateData.ULTIMATES[\"dread_rally\"].tagline",
-  "file": "scripts/data/ultimate_data.gd",
-  "line": 40,
-  "text": "Raise and rally the army",
-  "kind": "text"
- },
- {
   "id": "ultimate_data_UltimateData_ULTIMATES_dread_rally_description",
   "category": "Spells",
   "group": "Dread Rally",
@@ -40727,16 +40707,6 @@
   "line": 44,
   "text": "Decree",
   "kind": "name"
- },
- {
-  "id": "ultimate_data_UltimateData_ULTIMATES_sovereigns_decree_tagline",
-  "category": "Spells",
-  "group": "Sovereign's Decree",
-  "context": "UltimateData.ULTIMATES[\"sovereigns_decree\"].tagline",
-  "file": "scripts/data/ultimate_data.gd",
-  "line": 44,
-  "text": "Your dead take the blows",
-  "kind": "text"
  },
  {
   "id": "ultimate_data_UltimateData_ULTIMATES_sovereigns_decree_description",
@@ -40781,16 +40751,6 @@
   ]
  },
  {
-  "id": "ultimate_data_UltimateData_ULTIMATES_eclipse_tagline",
-  "category": "Spells",
-  "group": "Eclipse",
-  "context": "UltimateData.ULTIMATES[\"eclipse\"].tagline",
-  "file": "scripts/data/ultimate_data.gd",
-  "line": 48,
-  "text": "Darkness stops the world",
-  "kind": "text"
- },
- {
   "id": "ultimate_data_UltimateData_ULTIMATES_eclipse_description",
   "category": "Spells",
   "group": "Eclipse",
@@ -40829,16 +40789,6 @@
   "line": 52,
   "text": "Tide",
   "kind": "name"
- },
- {
-  "id": "ultimate_data_UltimateData_ULTIMATES_grave_tide_tagline",
-  "category": "Spells",
-  "group": "Grave Tide",
-  "context": "UltimateData.ULTIMATES[\"grave_tide\"].tagline",
-  "file": "scripts/data/ultimate_data.gd",
-  "line": 52,
-  "text": "The slain rise for you",
-  "kind": "text"
  },
  {
   "id": "ultimate_data_UltimateData_ULTIMATES_grave_tide_description",
@@ -55978,16 +55928,6 @@
   "kind": "name"
  },
  {
-  "id": "meta_data_MetaData_TREES_oath_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Oath",
-  "context": "MetaData.TREES[\"oath\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 113,
-  "text": "Opt-in difficulty for richer rewards",
-  "kind": "text"
- },
- {
   "id": "meta_data_MetaData_TREES_necromancy_display_name",
   "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
   "group": "Necromancy",
@@ -55996,16 +55936,6 @@
   "line": 114,
   "text": "Necromancy",
   "kind": "name"
- },
- {
-  "id": "meta_data_MetaData_TREES_necromancy_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Necromancy",
-  "context": "MetaData.TREES[\"necromancy\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 114,
-  "text": "Minion cap, health and damage",
-  "kind": "text"
  },
  {
   "id": "meta_data_MetaData_TREES_shadowcraft_display_name",
@@ -56018,16 +55948,6 @@
   "kind": "name"
  },
  {
-  "id": "meta_data_MetaData_TREES_shadowcraft_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Shadowcraft",
-  "context": "MetaData.TREES[\"shadowcraft\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 115,
-  "text": "Spell damage, cooldowns, AoE",
-  "kind": "text"
- },
- {
   "id": "meta_data_MetaData_TREES_survival_display_name",
   "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
   "group": "Survival",
@@ -56036,16 +55956,6 @@
   "line": 116,
   "text": "Survival",
   "kind": "name"
- },
- {
-  "id": "meta_data_MetaData_TREES_survival_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Survival",
-  "context": "MetaData.TREES[\"survival\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 116,
-  "text": "Health, armor and movement",
-  "kind": "text"
  },
  {
   "id": "meta_data_MetaData_TREES_fortune_display_name",
@@ -56058,16 +55968,6 @@
   "kind": "name"
  },
  {
-  "id": "meta_data_MetaData_TREES_fortune_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Fortune",
-  "context": "MetaData.TREES[\"fortune\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 117,
-  "text": "Pickup radius, luck and rerolls",
-  "kind": "text"
- },
- {
   "id": "meta_data_MetaData_TREES_dominion_display_name",
   "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
   "group": "Dominion",
@@ -56076,16 +55976,6 @@
   "line": 119,
   "text": "Dominion",
   "kind": "name"
- },
- {
-  "id": "meta_data_MetaData_TREES_dominion_improves",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Dominion",
-  "context": "MetaData.TREES[\"dominion\"].improves",
-  "file": "scripts/data/meta_data.gd",
-  "line": 119,
-  "text": "Run-start privileges",
-  "kind": "text"
  },
  {
   "id": "meta_data_MetaData_STATS_oath_tier_0",
@@ -58196,26 +58086,6 @@
   "kind": "text"
  },
  {
-  "id": "relic_ui_data_RelicUiData_EMPTY",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Relic Ui · Empty",
-  "context": "RelicUiData.EMPTY",
-  "file": "scripts/data/relic_ui_data.gd",
-  "line": 103,
-  "text": "Empty",
-  "kind": "name"
- },
- {
-  "id": "relic_ui_data_RelicUiData_NO_OFFERING",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Relic Ui · No Offering",
-  "context": "RelicUiData.NO_OFFERING",
-  "file": "scripts/data/relic_ui_data.gd",
-  "line": 105,
-  "text": "Offering",
-  "kind": "name"
- },
- {
   "id": "relic_ui_data_RelicUiData_NONE",
   "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
   "group": "Relic Ui · None",
@@ -58224,16 +58094,6 @@
   "line": 107,
   "text": "None",
   "kind": "name"
- },
- {
-  "id": "relic_ui_data_RelicUiData_BORROWED_TAG",
-  "category": "Ossuary (trees, masteries, relics, offerings, caskets, recolours)",
-  "group": "Relic Ui · Borrowed Tag",
-  "context": "RelicUiData.BORROWED_TAG",
-  "file": "scripts/data/relic_ui_data.gd",
-  "line": 109,
-  "text": "+1 lent",
-  "kind": "text"
  },
  {
   "id": "relic_ui_data_RelicUiData_LOCKED_SLOT_TIP",
@@ -58619,16 +58479,6 @@
   "file": "scripts/data/hyper_data.gd",
   "line": 38,
   "text": "Defeat Grand Inquisitor Seraphine (any difficulty) to unlock",
-  "kind": "text"
- },
- {
-  "id": "hyper_data_HyperData_UNLOCK_BANNER",
-  "category": "Difficulty, modifiers, Pact, Oath, Hyper",
-  "group": "Hyper · Unlock Banner",
-  "context": "HyperData.UNLOCK_BANNER",
-  "file": "scripts/data/hyper_data.gd",
-  "line": 40,
-  "text": "HYPER MODE UNLOCKED",
   "kind": "text"
  },
  {
@@ -59146,16 +58996,6 @@
   "kind": "name"
  },
  {
-  "id": "powerup_data_PowerupData_POWERUPS_magnet_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Soul Magnet",
-  "context": "PowerupData.POWERUPS[\"magnet\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 84,
-  "text": "Every soul crystal on the field answers your call.",
-  "kind": "text"
- },
- {
   "id": "powerup_data_PowerupData_POWERUPS_feast_display_name",
   "category": "In-run HUD, banners & level-up",
   "group": "Grave Feast",
@@ -59164,16 +59004,6 @@
   "line": 85,
   "text": "Grave Feast",
   "kind": "name"
- },
- {
-  "id": "powerup_data_PowerupData_POWERUPS_feast_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Grave Feast",
-  "context": "PowerupData.POWERUPS[\"feast\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 88,
-  "text": "A grim meal mends your body.",
-  "kind": "text"
  },
  {
   "id": "powerup_data_PowerupData_POWERUPS_hyper_display_name",
@@ -59186,16 +59016,6 @@
   "kind": "name"
  },
  {
-  "id": "powerup_data_PowerupData_POWERUPS_hyper_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Hyper",
-  "context": "PowerupData.POWERUPS[\"hyper\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 94,
-  "text": "Your spells strike twice as hard and twice as fast.",
-  "kind": "text"
- },
- {
   "id": "powerup_data_PowerupData_POWERUPS_stasis_display_name",
   "category": "In-run HUD, banners & level-up",
   "group": "Stasis",
@@ -59204,16 +59024,6 @@
   "line": 95,
   "text": "Stasis",
   "kind": "name"
- },
- {
-  "id": "powerup_data_PowerupData_POWERUPS_stasis_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Stasis",
-  "context": "PowerupData.POWERUPS[\"stasis\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 99,
-  "text": "Time itself halts for the Covenant.",
-  "kind": "text"
  },
  {
   "id": "powerup_data_PowerupData_POWERUPS_frenzy_display_name",
@@ -59226,16 +59036,6 @@
   "kind": "name"
  },
  {
-  "id": "powerup_data_PowerupData_POWERUPS_frenzy_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Dark Frenzy",
-  "context": "PowerupData.POWERUPS[\"frenzy\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 105,
-  "text": "Your undead fight in a blood-mad frenzy.",
-  "kind": "text"
- },
- {
   "id": "powerup_data_PowerupData_POWERUPS_nova_display_name",
   "category": "In-run HUD, banners & level-up",
   "group": "Soul Nova",
@@ -59244,16 +59044,6 @@
   "line": 106,
   "text": "Soul Nova",
   "kind": "name"
- },
- {
-  "id": "powerup_data_PowerupData_POWERUPS_nova_description",
-  "category": "In-run HUD, banners & level-up",
-  "group": "Soul Nova",
-  "context": "PowerupData.POWERUPS[\"nova\"].description",
-  "file": "scripts/data/powerup_data.gd",
-  "line": 111,
-  "text": "A nova of stolen souls scours the field.",
-  "kind": "text"
  },
  {
   "id": "necromancer_revive_1",
@@ -60830,16 +60620,6 @@
   "kind": "text"
  },
  {
-  "id": "victory_data_VictoryData_HL_EVOLUTION",
-  "category": "Results & victory",
-  "group": "Victory · Hl Evolution",
-  "context": "VictoryData.HL_EVOLUTION",
-  "file": "scripts/data/victory_data.gd",
-  "line": 204,
-  "text": "Evolution",
-  "kind": "name"
- },
- {
   "id": "victory_data_VictoryData_HL_MORE_EVOLUTIONS",
   "category": "Results & victory",
   "group": "Victory · Hl More Evolutions",
@@ -61429,76 +61209,6 @@
   "kind": "template"
  },
  {
-  "id": "settings_settings_ACTION_LABELS_move_up",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"move_up\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 43,
-  "text": "Move up",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_move_down",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"move_down\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 43,
-  "text": "Move down",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_move_left",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"move_left\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 43,
-  "text": "Move left",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_move_right",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"move_right\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 44,
-  "text": "Move right",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_toggle_aim",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"toggle_aim\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 44,
-  "text": "Shadow Bolt aim",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_dash",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"dash\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 44,
-  "text": "Grave Step (dash)",
-  "kind": "text"
- },
- {
-  "id": "settings_settings_ACTION_LABELS_ultimate",
-  "category": "Menus & settings text",
-  "group": "Settings",
-  "context": "settings.ACTION_LABELS[\"ultimate\"]",
-  "file": "scripts/core/settings.gd",
-  "line": 45,
-  "text": "Dread Rally (ultimate)",
-  "kind": "text"
- },
- {
   "id": "anubis_data_AnubisData_ENDING_ANNOUNCE_0",
   "category": "Menus & settings text",
   "group": "Anubis · Ending Announce",
@@ -61815,46 +61525,6 @@
   "kind": "name"
  },
  {
-  "id": "concord_rules_data_ConcordRulesData_RACE_NAMES_brood",
-  "category": "Menus & settings text",
-  "group": "Concord Rules · Race Names",
-  "context": "ConcordRulesData.RACE_NAMES[\"brood\"]",
-  "file": "scripts/data/concord_rules_data.gd",
-  "line": 42,
-  "text": "The Brood",
-  "kind": "text"
- },
- {
-  "id": "concord_rules_data_ConcordRulesData_RACE_NAMES_harvesters",
-  "category": "Menus & settings text",
-  "group": "Concord Rules · Race Names",
-  "context": "ConcordRulesData.RACE_NAMES[\"harvesters\"]",
-  "file": "scripts/data/concord_rules_data.gd",
-  "line": 43,
-  "text": "The Harvesters",
-  "kind": "text"
- },
- {
-  "id": "concord_rules_data_ConcordRulesData_RACE_NAMES_vrask",
-  "category": "Menus & settings text",
-  "group": "Concord Rules · Race Names",
-  "context": "ConcordRulesData.RACE_NAMES[\"vrask\"]",
-  "file": "scripts/data/concord_rules_data.gd",
-  "line": 44,
-  "text": "The Vrask",
-  "kind": "text"
- },
- {
-  "id": "concord_rules_data_ConcordRulesData_RACE_NAMES_luminous",
-  "category": "Menus & settings text",
-  "group": "Concord Rules · Race Names",
-  "context": "ConcordRulesData.RACE_NAMES[\"luminous\"]",
-  "file": "scripts/data/concord_rules_data.gd",
-  "line": 45,
-  "text": "The Luminous",
-  "kind": "text"
- },
- {
   "id": "confirm_data_ConfirmData_QUIT_0",
   "category": "Menus & settings text",
   "group": "Confirm dialogs · Quit",
@@ -61945,26 +61615,6 @@
   "kind": "name"
  },
  {
-  "id": "confirm_data_ConfirmData_REFUND_0",
-  "category": "Menus & settings text",
-  "group": "Confirm dialogs · Refund",
-  "context": "ConfirmData.REFUND[0]",
-  "file": "scripts/data/confirm_data.gd",
-  "line": 27,
-  "text": "Refund All?",
-  "kind": "text"
- },
- {
-  "id": "confirm_data_ConfirmData_REFUND_1",
-  "category": "Menus & settings text",
-  "group": "Confirm dialogs · Refund",
-  "context": "ConfirmData.REFUND[1]",
-  "file": "scripts/data/confirm_data.gd",
-  "line": 27,
-  "text": "Every upgrade returns to tier 0 and %d Soul Ash comes back.",
-  "kind": "template"
- },
- {
   "id": "confirm_data_ConfirmData_RESET_KEYS_0",
   "category": "Menus & settings text",
   "group": "Confirm dialogs · Reset Keys",
@@ -62012,16 +61662,6 @@
   "file": "scripts/data/court_rules_data.gd",
   "line": 128,
   "text": "THE BLOOD MOON RISES: the Court feeds!",
-  "kind": "text"
- },
- {
-  "id": "court_rules_data_CourtRulesData_BLOOD_MOON_set_banner",
-  "category": "Menus & settings text",
-  "group": "Court Rules · Blood Moon",
-  "context": "CourtRulesData.BLOOD_MOON[\"set_banner\"]",
-  "file": "scripts/data/court_rules_data.gd",
-  "line": 129,
-  "text": "The Blood Moon sets.",
   "kind": "text"
  },
  {
@@ -66020,16 +65660,6 @@
   "kind": "text"
  },
  {
-  "id": "shogunate_rules_data_ShogunateRulesData_PHASE_NAMES_3",
-  "category": "Menus & settings text",
-  "group": "Shogunate Rules · Phase Names",
-  "context": "ShogunateRulesData.PHASE_NAMES[3]",
-  "file": "scripts/data/shogunate_rules_data.gd",
-  "line": 34,
-  "text": "endless night",
-  "kind": "text"
- },
- {
   "id": "shogunate_rules_data_ShogunateRulesData_SUN_BANNERS_dusk",
   "category": "Menus & settings text",
   "group": "Shogunate Rules · Sun Banners",
@@ -66162,456 +65792,6 @@
   "kind": "text"
  },
  {
-  "id": "song_data_SongData_TITLES_graveyard",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"graveyard\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 59,
-  "text": "Where the Bells Rot",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_crimson_march",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"crimson_march\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 60,
-  "text": "The Crimson March",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_sanctum",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"sanctum\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 61,
-  "text": "Judgment Without End",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_cutter",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"cutter\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 62,
-  "text": "Fog on the Cutter",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_galleon",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"galleon\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 63,
-  "text": "Broadside",
-  "kind": "name"
- },
- {
-  "id": "song_data_SongData_TITLES_maelstrom",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"maelstrom\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 64,
-  "text": "Dead Men's Oath",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_ravensmoor",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"ravensmoor\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 65,
-  "text": "Moonfang Waltz",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_witchwood",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"witchwood\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 66,
-  "text": "The Witch Circle Dances",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_castle_sanguis",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"castle_sanguis\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 67,
-  "text": "The Queen Is Thirsty",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_skid_row",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"skid_row\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 68,
-  "text": "Skid Row After Dark",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_fort_kessler",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"fort_kessler\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 69,
-  "text": "Hold Fort Kessler",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_liberty_heights",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"liberty_heights\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 70,
-  "text": "No Heroes Left",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_province",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"province\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 71,
-  "text": "Ash Over the Paddies",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_kurogane",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"kurogane\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 72,
-  "text": "Six Regiments",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_sun_road",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"sun_road\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 73,
-  "text": "The Sun Goes Out",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_barrow_fields",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"barrow_fields\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 74,
-  "text": "Barrow Frost",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_valgard",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"valgard\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 75,
-  "text": "The Feast of Valgard",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_vigrid",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"vigrid\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 76,
-  "text": "Twilight of the Wolf",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_necropolis",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"necropolis\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 77,
-  "text": "Sand in the Canopic Jars",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_lioness_temple",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"lioness_temple\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 78,
-  "text": "Eye of the Lioness",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_two_truths",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"two_truths\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 79,
-  "text": "The Weighing",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_ilion",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"ilion\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 80,
-  "text": "The Shores of Ilion",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_olympus",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"olympus\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 81,
-  "text": "Trial of the Pantheon",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_underworld",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"underworld\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 82,
-  "text": "Asphodel",
-  "kind": "name"
- },
- {
-  "id": "song_data_SongData_TITLES_burning_gate",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"burning_gate\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 83,
-  "text": "Brimstone Gate",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_silk_palace",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"silk_palace\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 84,
-  "text": "Silk and Ash",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_pandemonium",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"pandemonium\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 85,
-  "text": "The Morning Star Falls",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_silver_stair",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"silver_stair\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 86,
-  "text": "The Silver Stair",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_wheel_of_thrones",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"wheel_of_thrones\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 87,
-  "text": "The Wheel Turns",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_empyrean",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"empyrean\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 88,
-  "text": "Be Not Afraid",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_harbour",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"harbour\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 89,
-  "text": "Gullhaven Fog",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_archive",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"archive\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 90,
-  "text": "Nothing Unwritten",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_spire",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"spire\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 91,
-  "text": "The Dead God Dreams",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_wastes",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"wastes\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 92,
-  "text": "Static in the Wastes",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_assembly",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"assembly\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 93,
-  "text": "Assembly Line",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_citadel",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"citadel\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 94,
-  "text": "Deus Ex Machina",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_crash_site",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"crash_site\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 95,
-  "text": "Something Fell",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_proving_moon",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"proving_moon\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 96,
-  "text": "The Hunt-Lord's Moon",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_ark",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"ark\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 97,
-  "text": "The Final Harvest",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_fern_basin",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"fern_basin\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 98,
-  "text": "Tar and Fern",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_great_plain",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"great_plain\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 99,
-  "text": "Stampede",
-  "kind": "name"
- },
- {
-  "id": "song_data_SongData_TITLES_last_day",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"last_day\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 100,
-  "text": "The Day the Sky Fell",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_greenwood",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"greenwood\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 101,
-  "text": "The Greenwood Hunt",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_fae_court",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"fae_court\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 102,
-  "text": "A Fair Bargain",
-  "kind": "text"
- },
- {
-  "id": "song_data_SongData_TITLES_world_tree",
-  "category": "Menus & settings text",
-  "group": "Song · Titles",
-  "context": "SongData.TITLES[\"world_tree\"]",
-  "file": "scripts/data/song_data.gd",
-  "line": 103,
-  "text": "The First Spring",
-  "kind": "text"
- },
- {
   "id": "stag_king_data_StagKingData_ENDING_ANNOUNCE_0",
   "category": "Menus & settings text",
   "group": "Stag King · Ending Announce",
@@ -66721,26 +65901,6 @@
   "file": "scripts/data/stag_king_data.gd",
   "line": 135,
   "text": "The Antler Crown breaks: strike the Stag King now!",
-  "kind": "text"
- },
- {
-  "id": "stance_data_StanceData_STANCES_bone_ring_display_name",
-  "category": "Menus & settings text",
-  "group": "Bone Ring",
-  "context": "StanceData.STANCES[\"bone_ring\"].display_name",
-  "file": "scripts/data/stance_data.gd",
-  "line": 39,
-  "text": "Bone Ring",
-  "kind": "name"
- },
- {
-  "id": "stance_data_StanceData_STANCES_bone_ring_description",
-  "category": "Menus & settings text",
-  "group": "Bone Ring",
-  "context": "StanceData.STANCES[\"bone_ring\"].description",
-  "file": "scripts/data/stance_data.gd",
-  "line": 40,
-  "text": "Your army rings you in bone and fires outward in every direction.",
   "kind": "text"
  },
  {
@@ -67471,56 +66631,6 @@
   "file": "scripts/data/vrask_tal_data.gd",
   "line": 124,
   "text": "THE LAST TROPHY: the bomb goes off, and takes the Hunt-Lord with it!",
-  "kind": "text"
- },
- {
-  "id": "wild_rules_data_WildRulesData_SEASON_NAMES_0",
-  "category": "Menus & settings text",
-  "group": "Wild Rules · Season Names",
-  "context": "WildRulesData.SEASON_NAMES[0]",
-  "file": "scripts/data/wild_rules_data.gd",
-  "line": 49,
-  "text": "Spring",
-  "kind": "name"
- },
- {
-  "id": "wild_rules_data_WildRulesData_SEASON_NAMES_1",
-  "category": "Menus & settings text",
-  "group": "Wild Rules · Season Names",
-  "context": "WildRulesData.SEASON_NAMES[1]",
-  "file": "scripts/data/wild_rules_data.gd",
-  "line": 49,
-  "text": "Summer",
-  "kind": "name"
- },
- {
-  "id": "wild_rules_data_WildRulesData_SEASON_NAMES_2",
-  "category": "Menus & settings text",
-  "group": "Wild Rules · Season Names",
-  "context": "WildRulesData.SEASON_NAMES[2]",
-  "file": "scripts/data/wild_rules_data.gd",
-  "line": 49,
-  "text": "Autumn",
-  "kind": "name"
- },
- {
-  "id": "wild_rules_data_WildRulesData_SEASON_NAMES_3",
-  "category": "Menus & settings text",
-  "group": "Wild Rules · Season Names",
-  "context": "WildRulesData.SEASON_NAMES[3]",
-  "file": "scripts/data/wild_rules_data.gd",
-  "line": 49,
-  "text": "Winter",
-  "kind": "name"
- },
- {
-  "id": "wild_rules_data_WildRulesData_SEASON_NAMES_4",
-  "category": "Menus & settings text",
-  "group": "Wild Rules · Season Names",
-  "context": "WildRulesData.SEASON_NAMES[4]",
-  "file": "scripts/data/wild_rules_data.gd",
-  "line": 49,
-  "text": "Spring Returns",
   "kind": "text"
  },
  {
