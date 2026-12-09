@@ -44,3 +44,4 @@ add("2026-12-07", "a giant vampire bat hunts my skeletons", 3, [
     ("castle_sanguis", 7, 76, ["--spawn=chiropteran_king@50"], "the Chiropteran King"),
     ("castle_sanguis", 6, 81, ["--spawn=chiropteran_king@50"], "later in the same run"),
     ("castle_sanguis", 7, 81, ["--spawn=chiropteran_king@50"], "later in the same run")])
+# 2026-12-09 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs the dinosaurs", Scarmaw / Old Ironbrow / Old Gravejaw in three bands; spec daily/2026-12-09.json; board "acts1314" at strengths 2e11 / 4e11 / 1e12 for waves 400 / 410 / 420 gives 10 s fights)
