@@ -45,3 +45,8 @@ add("2026-12-07", "a giant vampire bat hunts my skeletons", 3, [
     ("castle_sanguis", 6, 81, ["--spawn=chiropteran_king@50"], "later in the same run"),
     ("castle_sanguis", 7, 81, ["--spawn=chiropteran_king@50"], "later in the same run")])
 # 2026-12-09 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs the dinosaurs", Scarmaw / Old Ironbrow / Old Gravejaw in three bands; spec daily/2026-12-09.json; board "acts1314" at strengths 2e11 / 4e11 / 1e12 for waves 400 / 410 / 420 gives 10 s fights)
+add("2026-12-08", "a kirin charges through my army", 3, [
+    ("sun_road", 4, 76, ["--spawn=kirin@50"], "the Kirin"),
+    ("sun_road", 5, 76, ["--spawn=kirin@50"], "the Kirin"),
+    ("sun_road", 6, 76, ["--spawn=kirin@50"], "the Kirin"),
+    ("sun_road", 7, 76, ["--spawn=kirin@50"], "the Kirin")])
