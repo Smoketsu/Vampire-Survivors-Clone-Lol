@@ -50,3 +50,8 @@ add("2026-12-08", "a kirin charges through my army", 3, [
     ("sun_road", 5, 76, ["--spawn=kirin@50"], "the Kirin"),
     ("sun_road", 6, 76, ["--spawn=kirin@50"], "the Kirin"),
     ("sun_road", 7, 76, ["--spawn=kirin@50"], "the Kirin")])
+add("2026-12-10", "the bog mother crawled out of the swamp", 3, [
+    ("witchwood", 4, 76, ["--spawn=bog_mother@50"], "the Bog Mother (seed 6 never showed her, seed 7 kept her at the bottom edge)"),
+    ("witchwood", 5, 76, ["--spawn=bog_mother@50"], "the Bog Mother"),
+    ("witchwood", 4, 81, ["--spawn=bog_mother@50"], "later in the same run"),
+    ("witchwood", 5, 81, ["--spawn=bog_mother@50"], "later in the same run")])
