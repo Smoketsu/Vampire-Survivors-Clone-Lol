@@ -55,3 +55,8 @@ add("2026-12-10", "the bog mother crawled out of the swamp", 3, [
     ("witchwood", 5, 76, ["--spawn=bog_mother@50"], "the Bog Mother"),
     ("witchwood", 4, 81, ["--spawn=bog_mother@50"], "later in the same run"),
     ("witchwood", 5, 81, ["--spawn=bog_mother@50"], "later in the same run")])
+add("2026-12-11", "a sand colossus woke up in the necropolis", 3, [
+    ("necropolis", 6, 76, ["--spawn=sand_colossus@50"], "the Sand Colossus in a mummy horde, beside the necromancer"),
+    ("necropolis", 4, 76, ["--spawn=sand_colossus@50"], "the Sand Colossus"),
+    ("necropolis", 7, 76, ["--spawn=sand_colossus@50"], "the Sand Colossus leading a column of mummies"),
+    ("necropolis", 6, 81, ["--spawn=sand_colossus@50"], "later in the first run (seed 5 never showed him)")])
