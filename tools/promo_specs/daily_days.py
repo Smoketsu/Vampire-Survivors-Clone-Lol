@@ -60,3 +60,4 @@ add("2026-12-11", "a sand colossus woke up in the necropolis", 3, [
     ("necropolis", 4, 76, ["--spawn=sand_colossus@50"], "the Sand Colossus"),
     ("necropolis", 7, 76, ["--spawn=sand_colossus@50"], "the Sand Colossus leading a column of mummies"),
     ("necropolis", 6, 81, ["--spawn=sand_colossus@50"], "later in the first run (seed 5 never showed him)")])
+# 2026-12-12 (spin-off, not an add(): Gravewatch, "tower defense but the dinosaurs stampede", the Last Day map at 2x from wave 10; spec daily/2026-12-12.json, cut by tools/make_trailer.py)
