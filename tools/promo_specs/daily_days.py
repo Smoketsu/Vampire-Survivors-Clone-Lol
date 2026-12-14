@@ -66,3 +66,8 @@ add("2026-12-13", "a fallen seraph leads hell's army", 3, [
     ("pandemonium", 5, 76, ["--spawn=seraph_general@50,demon_brute@50x3"], "the Fallen Seraph General and demon brutes"),
     ("pandemonium", 6, 76, ["--spawn=seraph_general@50,demon_brute@50x3"], "the Fallen Seraph General and demon brutes"),
     ("pandemonium", 7, 76, ["--spawn=seraph_general@50,demon_brute@50x3"], "the Fallen Seraph General and demon brutes")])
+add("2026-12-14", "pirates boarded my undead army", 3, [
+    ("galleon", 5, 76, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "columns of swashbucklers and two boarding bruisers on the galleon's deck"),
+    ("cutter", 6, 76, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "a pirate crew on the cutter"),
+    ("maelstrom", 7, 76, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "bruisers and swashbucklers on the Maelstrom's deck"),
+    ("galleon", 5, 81, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "later in the first run (seed 4 had few pirates in frame)")])
