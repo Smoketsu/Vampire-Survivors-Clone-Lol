@@ -71,3 +71,8 @@ add("2026-12-14", "pirates boarded my undead army", 3, [
     ("cutter", 6, 76, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "a pirate crew on the cutter"),
     ("maelstrom", 7, 76, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "bruisers and swashbucklers on the Maelstrom's deck"),
     ("galleon", 5, 81, ["--spawn=old_hollow_eye@50,boarding_bruiser@50x4,swashbuckler@50x6"], "later in the first run (seed 4 had few pirates in frame)")])
+add("2026-12-15", "the forest itself came for my skeletons", 3, [
+    ("fae_court", 6, 76, ["--spawn=treant@50x3,great_stag@50x2"], "treants and a great stag in the army's ranks"),
+    ("greenwood", 4, 76, ["--spawn=treant@50x3,great_stag@50x2"], "treants and a great stag"),
+    ("greenwood", 5, 76, ["--spawn=treant@50x3,great_stag@50x2"], "great stags"),
+    ("fae_court", 6, 81, ["--spawn=treant@50x3,great_stag@50x2"], "later in the first run (world_tree seed 7 showed neither)")])
