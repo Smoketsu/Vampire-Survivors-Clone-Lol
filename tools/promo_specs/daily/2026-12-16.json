@@ -1,0 +1,217 @@
+{
+ "root": "/home/user",
+ "bpm": 120,
+ "music": "Necropathy-Auto-Battler-/assets/audio/music/kurogane.ogg",
+ "music_start": 16.0,
+ "shots": [
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kage.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kurogane.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu2.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "my skeletons vs",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 250,
+     "from": 0.0,
+     "to": 2.0
+    },
+    {
+     "text": "the shogun's court",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 334,
+     "from": 0.0,
+     "to": 2.0
+    }
+   ]
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kage.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kurogane.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu2.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kage.avi",
+     "ss": 5.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kurogane.avi",
+     "ss": 5.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu2.avi",
+     "ss": 5.6,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kage.avi",
+     "ss": 8.0,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/kurogane.avi",
+     "ss": 8.0,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu2.avi",
+     "ss": 8.0,
+     "crop": [
+      740,
+      210,
+      1080,
+      640
+     ]
+    }
+   ],
+   "beats": 3
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/amaterasu2.avi",
+   "ss": 4.0,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 5,
+   "dim": 0.66,
+   "logo": {
+    "file": "Necropathy-Auto-Battler-/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Ossuary Tactics",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}

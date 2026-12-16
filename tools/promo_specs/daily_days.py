@@ -76,3 +76,4 @@ add("2026-12-15", "the forest itself came for my skeletons", 3, [
     ("greenwood", 4, 76, ["--spawn=treant@50x3,great_stag@50x2"], "treants and a great stag"),
     ("greenwood", 5, 76, ["--spawn=treant@50x3,great_stag@50x2"], "great stags"),
     ("fae_court", 6, 81, ["--spawn=treant@50x3,great_stag@50x2"], "later in the first run (world_tree seed 7 showed neither)")])
+# 2026-12-16 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs the shogun's court", Kage / Shogun Kurogane / Amaterasu in three bands; spec daily/2026-12-16.json; board "full" at strengths 1.5e4 / 2e4 / 3e4 for waves 130 / 140 / 150 gives 10 s fights)
