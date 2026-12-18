@@ -82,3 +82,8 @@ add("2026-12-17", "samurai cavalry charged my skeletons", 3, [
     ("kurogane", 5, 76, ["--spawn=general_left@50,kiba_musha@50x4"], "the General of the Left and mounted samurai"),
     ("kurogane", 6, 76, ["--spawn=general_left@50,kiba_musha@50x4"], "the General of the Left and mounted samurai"),
     ("kurogane", 7, 76, ["--spawn=general_left@50,kiba_musha@50x4"], "the General of the Left and mounted samurai")])
+add("2026-12-18", "the machines built a trojan horse", 2, [
+    ("wastes", 4, 84, ["--spawn=trojan_horse@50,juggernaut@50x2"], "the Trojan Horse and two juggernauts (it is slow: at 76 it was still off screen)"),
+    ("wastes", 4, 92, ["--spawn=trojan_horse@50,juggernaut@50x2"], "the Trojan Horse beside the necromancer's army"),
+    ("wastes", 4, 100, ["--spawn=trojan_horse@50,juggernaut@50x2"], "later in the same run"),
+    ("wastes", 7, 86, ["--spawn=trojan_horse@50,juggernaut@50x2"], "dropped from the cut (cuts = 2): seeds 6 and 7 never brought the Horse into frame")])
