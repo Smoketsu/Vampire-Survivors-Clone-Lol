@@ -87,3 +87,4 @@ add("2026-12-18", "the machines built a trojan horse", 2, [
     ("wastes", 4, 92, ["--spawn=trojan_horse@50,juggernaut@50x2"], "the Trojan Horse beside the necromancer's army"),
     ("wastes", 4, 100, ["--spawn=trojan_horse@50,juggernaut@50x2"], "later in the same run"),
     ("wastes", 7, 86, ["--spawn=trojan_horse@50,juggernaut@50x2"], "dropped from the cut (cuts = 2): seeds 6 and 7 never brought the Horse into frame")])
+# 2026-12-19 (spin-off, not an add(): Gravewatch, "tower defense but the superheroes show up", Liberty Heights at 2x from wave 14; spec daily/2026-12-19.json, cut by tools/make_trailer.py)

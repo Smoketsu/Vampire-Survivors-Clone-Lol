@@ -1,0 +1,130 @@
+{
+ "root": "/home/user",
+ "bpm": 140,
+ "music": "Tower-Defence-Necropathy/assets/audio/music/liberty_heights.ogg",
+ "music_start": 13.714,
+ "shots": [
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 26.0,
+   "fit": true,
+   "beats": 4,
+   "texts": [
+    {
+     "text": "tower defense but",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 330,
+     "from": 0.0,
+     "to": 1.7
+    },
+    {
+     "text": "the superheroes show up",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 414,
+     "from": 0.0,
+     "to": 1.7
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 27.2,
+   "crop": [
+    700,
+    100,
+    540,
+    960
+   ],
+   "beats": 4,
+   "pan": [
+    1300,
+    100
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 30.5,
+   "crop": [
+    1300,
+    360,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 37.0,
+   "crop": [
+    900,
+    400,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 40.5,
+   "crop": [
+    1180,
+    100,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/liberty2x.avi",
+   "ss": 45.0,
+   "crop": [
+    1300,
+    360,
+    540,
+    960
+   ],
+   "beats": 8,
+   "dim": 0.66,
+   "logo": {
+    "file": "Tower-Defence-Necropathy/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Gravewatch",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}
