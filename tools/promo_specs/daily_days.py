@@ -88,3 +88,8 @@ add("2026-12-18", "the machines built a trojan horse", 2, [
     ("wastes", 4, 100, ["--spawn=trojan_horse@50,juggernaut@50x2"], "later in the same run"),
     ("wastes", 7, 86, ["--spawn=trojan_horse@50,juggernaut@50x2"], "dropped from the cut (cuts = 2): seeds 6 and 7 never brought the Horse into frame")])
 # 2026-12-19 (spin-off, not an add(): Gravewatch, "tower defense but the superheroes show up", Liberty Heights at 2x from wave 14; spec daily/2026-12-19.json, cut by tools/make_trailer.py)
+add("2026-12-20", "something huge crawled out of the harbour", 3, [
+    ("harbour", 7, 78, ["--spawn=harbourmaster@50"], "the Harbourmaster beside the necromancer"),
+    ("harbour", 4, 80, ["--spawn=harbourmaster@50"], "the Harbourmaster swinging his anchor"),
+    ("harbour", 5, 82, ["--spawn=harbourmaster@50"], "the Harbourmaster behind a drowned column (at 78 he was at the frame's edge)"),
+    ("harbour", 7, 84, ["--spawn=harbourmaster@50"], "later in the first run (seed 6 kept him at the bottom edge)")])
