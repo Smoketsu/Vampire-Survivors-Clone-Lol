@@ -93,3 +93,8 @@ add("2026-12-20", "something huge crawled out of the harbour", 3, [
     ("harbour", 4, 80, ["--spawn=harbourmaster@50"], "the Harbourmaster swinging his anchor"),
     ("harbour", 5, 82, ["--spawn=harbourmaster@50"], "the Harbourmaster behind a drowned column (at 78 he was at the frame's edge)"),
     ("harbour", 7, 84, ["--spawn=harbourmaster@50"], "later in the first run (seed 6 kept him at the bottom edge)")])
+add("2026-12-21", "the library has a librarian. it's a giant eye", 2, [
+    ("archive", 4, 78, ["--spawn=librarian@50"], "the Librarian (a tentacled eye) and its beam, beside the necromancer"),
+    ("archive", 7, 82, ["--spawn=librarian@50"], "the Librarian (at 78 it was at the left edge)"),
+    ("archive", 4, 84, ["--spawn=librarian@50"], "later in the first run"),
+    ("archive", 6, 82, ["--spawn=librarian@50"], "dropped from the cut (cuts = 2): seeds 5 and 6 never showed it")])
