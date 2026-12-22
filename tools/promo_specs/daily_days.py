@@ -98,3 +98,8 @@ add("2026-12-21", "the library has a librarian. it's a giant eye", 2, [
     ("archive", 7, 82, ["--spawn=librarian@50"], "the Librarian (at 78 it was at the left edge)"),
     ("archive", 4, 84, ["--spawn=librarian@50"], "later in the first run"),
     ("archive", 6, 82, ["--spawn=librarian@50"], "dropped from the cut (cuts = 2): seeds 5 and 6 never showed it")])
+add("2026-12-22", "the factory sent its prototype after me", 3, [
+    ("assembly", 7, 84, ["--spawn=beta_build@50"], "the Beta Build in the middle of the necromancer's army"),
+    ("assembly", 5, 84, ["--spawn=beta_build@50"], "the Beta Build beside a conveyor"),
+    ("assembly", 6, 84, ["--spawn=beta_build@50"], "the Beta Build"),
+    ("assembly", 4, 87, ["--spawn=beta_build@50"], "the Beta Build (at 84 it stood under the hook text)")])
