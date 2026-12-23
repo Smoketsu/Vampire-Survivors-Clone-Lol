@@ -23,8 +23,9 @@ Spec (JSON; relative paths are read from the spec's "root", itself relative to t
                  corner there over the shot
         "fit"    true: the whole frame scaled to 1080 wide in the middle, over a blurred, darkened copy that fills
                  the frame (an establishing shot of a landscape game)
-      or "stack": three of {"src", "ss", "crop": [x, y, w, h]} shown as three bands of 1080 x 640 (crop w : h at
-                 27 : 16), top to bottom, with a dark line between them (three fights at once)
+      or "stack": two or three of {"src", "ss", "crop": [x, y, w, h]} shown as bands, top to bottom, with a dark
+                 line between them (fights side by side): three bands of 1080 x 640 (crop w : h at 27 : 16) or two
+                 bands of 1080 x 960 (crop w : h at 9 : 8)
     "flash"      false = no white flash on this shot's first frames (default: every shot but the first flashes)
     "dim"        0..1, darkens the picture (an end card behind text)
     "shade"      true: a soft dark gradient over the top SHADE_H px, so text stays readable over a busy fight
@@ -45,7 +46,6 @@ from make_promo_clip import (text_png, run, TEXT_FADE, CRF, AAC_BITRATE, MAXRATE
 
 W, H = 1080, 1920        # video size (px)
 FPS = 30                 # frames per second of the trailer
-BAND_H = 640             # height of one band of a "stack" shot (px): three fill the frame
 FLASH = 0.10             # s a shot's opening white flash lasts
 FIT_BLUR = 24            # blur radius (px) of the background copy behind a "fit" shot
 FIT_DIM = 0.8            # brightness of that background copy (0..1; 0.45 came out black on the dark maps)
@@ -60,14 +60,16 @@ def shot_video(root, shot, dur, first, work, n):
     """Renders shot n (dur seconds) to <work>/shot_NN.mkv (lossless RGB, 1080 x 1920, no audio); returns its path."""
     inputs, filt = [], []
     if "stack" in shot:
-        assert len(shot["stack"]) == 3, "a stack shot has exactly three bands"
+        bands = len(shot["stack"])  # bands in this shot
+        assert bands in (2, 3), "a stack shot has two or three bands"
+        band_h = H // bands         # height of one band (px): 960 for two, 640 for three
         for i, part in enumerate(shot["stack"]):
             x, y, w, h = part["crop"]
             inputs += ["-ss", "%.3f" % part["ss"], "-t", "%.3f" % (dur + 0.2), "-i", os.path.join(root, part["src"])]
             filt.append("[%d:v]fps=%d,crop=%d:%d:%d:%d,scale=%d:%d:flags=neighbor,drawbox=0:0:iw:3:color=0x140d1f:t=fill,"
-                        "drawbox=0:ih-3:iw:3:color=0x140d1f:t=fill[b%d]" % (i, FPS, w, h, x, y, W, BAND_H, i))
-        filt.append("[b0][b1][b2]vstack=inputs=3[pic]")
-        k = 3
+                        "drawbox=0:ih-3:iw:3:color=0x140d1f:t=fill[b%d]" % (i, FPS, w, h, x, y, W, band_h, i))
+        filt.append("".join("[b%d]" % i for i in range(bands)) + "vstack=inputs=%d[pic]" % bands)
+        k = bands
     else:
         inputs += ["-ss", "%.3f" % shot["ss"], "-t", "%.3f" % (dur + 0.2), "-i", os.path.join(root, shot["src"])]
         if shot.get("fit"):

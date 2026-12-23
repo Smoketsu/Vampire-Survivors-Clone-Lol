@@ -1,0 +1,167 @@
+{
+ "root": "/home/user",
+ "bpm": 132,
+ "music": "Necropathy-Auto-Battler-/assets/audio/music/vigrid.ogg",
+ "music_start": 14.545,
+ "shots": [
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/sigrun.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/odin.avi",
+     "ss": 1.3,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    }
+   ],
+   "beats": 4,
+   "shade": true,
+   "texts": [
+    {
+     "text": "my skeletons vs valhalla",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 250,
+     "from": 0.0,
+     "to": 1.8
+    }
+   ]
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/sigrun.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/odin.avi",
+     "ss": 3.2,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    }
+   ],
+   "beats": 4
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/sigrun.avi",
+     "ss": 5.6,
+     "crop": [
+      500,
+      300,
+      1080,
+      960
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/odin.avi",
+     "ss": 5.6,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    }
+   ],
+   "beats": 4
+  },
+  {
+   "stack": [
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/sigrun.avi",
+     "ss": 8.0,
+     "crop": [
+      500,
+      300,
+      1080,
+      960
+     ]
+    },
+    {
+     "src": "Necropathy-Auto-Battler-/build/trailer/odin.avi",
+     "ss": 8.0,
+     "crop": [
+      740,
+      300,
+      1080,
+      960
+     ]
+    }
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Necropathy-Auto-Battler-/build/trailer/odin.avi",
+   "ss": 2.5,
+   "crop": [
+    1180,
+    200,
+    540,
+    960
+   ],
+   "beats": 8,
+   "dim": 0.66,
+   "logo": {
+    "file": "Necropathy-Auto-Battler-/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Ossuary Tactics",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}
