@@ -104,3 +104,8 @@ add("2026-12-22", "the factory sent its prototype after me", 3, [
     ("assembly", 6, 84, ["--spawn=beta_build@50"], "the Beta Build"),
     ("assembly", 4, 87, ["--spawn=beta_build@50"], "the Beta Build (at 84 it stood under the hook text)")])
 # 2026-12-23 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs valhalla", Sigrun / Odin with Fenrir in TWO bands of 1080 x 960; spec daily/2026-12-23.json; board "full" at strengths 1.5e5 / 3e5 for waves 170 / 180 gives 10 s fights)
+add("2026-12-24", "a lion-headed god guards this temple", 2, [
+    ("lioness_temple", 4, 92, ["--spawn=lion_warden@50"], "the Lion Warden leading the mummies (slow: not on screen before ~90 s)"),
+    ("lioness_temple", 4, 104, ["--spawn=lion_warden@50"], "the Lion Warden at the left edge of a mummy column"),
+    ("lioness_temple", 4, 98, ["--spawn=lion_warden@50"], "the mummy horde only: he is out of frame here"),
+    ("lioness_temple", 5, 92, ["--spawn=lion_warden@50"], "dropped from the cut (cuts = 2): seed 5 never showed him")])
