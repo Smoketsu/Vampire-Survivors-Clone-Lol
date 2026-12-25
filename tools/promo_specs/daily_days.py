@@ -109,3 +109,8 @@ add("2026-12-24", "a lion-headed god guards this temple", 2, [
     ("lioness_temple", 4, 104, ["--spawn=lion_warden@50"], "the Lion Warden at the left edge of a mummy column"),
     ("lioness_temple", 4, 98, ["--spawn=lion_warden@50"], "the mummy horde only: he is out of frame here"),
     ("lioness_temple", 5, 92, ["--spawn=lion_warden@50"], "dropped from the cut (cuts = 2): seed 5 never showed him")])
+add("2026-12-25", "the wild hunt rides through my army", 3, [
+    ("greenwood", 4, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds"),
+    ("greenwood", 5, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds"),
+    ("greenwood", 6, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds"),
+    ("greenwood", 7, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds")])
