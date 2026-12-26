@@ -1,0 +1,130 @@
+{
+ "root": "/home/user",
+ "bpm": 104,
+ "music": "Tower-Defence-Necropathy/assets/audio/music/olympus.ogg",
+ "music_start": 18.462,
+ "shots": [
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 22.5,
+   "fit": true,
+   "beats": 4,
+   "texts": [
+    {
+     "text": "tower defense vs",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 330,
+     "from": 0.0,
+     "to": 2.2
+    },
+    {
+     "text": "the legions of olympus",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 414,
+     "from": 0.0,
+     "to": 2.2
+    }
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 23.2,
+   "crop": [
+    0,
+    480,
+    540,
+    960
+   ],
+   "beats": 3,
+   "pan": [
+    300,
+    480
+   ]
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 27.0,
+   "crop": [
+    1200,
+    480,
+    540,
+    960
+   ],
+   "beats": 3
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 38.0,
+   "crop": [
+    1100,
+    480,
+    540,
+    960
+   ],
+   "beats": 4
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 34.0,
+   "crop": [
+    1700,
+    480,
+    540,
+    960
+   ],
+   "beats": 3
+  },
+  {
+   "src": "Tower-Defence-Necropathy/build/trailer/olympus2x.avi",
+   "ss": 44.0,
+   "crop": [
+    1200,
+    480,
+    540,
+    960
+   ],
+   "beats": 6,
+   "dim": 0.66,
+   "logo": {
+    "file": "Tower-Defence-Necropathy/assets/ui/logo.png",
+    "y": 520,
+    "scale": 3
+   },
+   "texts": [
+    {
+     "text": "Gravewatch",
+     "font": "jacquard",
+     "size": 43,
+     "scale": 3,
+     "color": "gold",
+     "y": 790,
+     "from": 0.2
+    },
+    {
+     "text": "free in your browser",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1040,
+     "from": 0.4
+    },
+    {
+     "text": "link in bio",
+     "font": "jersey",
+     "size": 38,
+     "scale": 2,
+     "color": "white",
+     "y": 1124,
+     "from": 0.7
+    }
+   ]
+  }
+ ]
+}
