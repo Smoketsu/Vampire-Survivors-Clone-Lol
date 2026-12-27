@@ -115,3 +115,8 @@ add("2026-12-25", "the wild hunt rides through my army", 3, [
     ("greenwood", 6, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds"),
     ("greenwood", 7, 72, ["--spawn=huntsman@50,wild_rider@50x4,hunt_hound@50x6"], "the Huntsman, wild riders and hounds")])
 # 2026-12-26 (spin-off, not an add(): Gravewatch, "tower defense vs the legions of olympus", Mount Olympus at 2x from wave 12; spec daily/2026-12-26.json, cut by tools/make_trailer.py)
+add("2026-12-27", "the oldest werewolf in the woods found me", 3, [
+    ("ravensmoor", 4, 74, ["--spawn=old_greymane@50"], "Old Greymane"),
+    ("ravensmoor", 5, 74, ["--spawn=old_greymane@50"], "Old Greymane"),
+    ("ravensmoor", 6, 74, ["--spawn=old_greymane@50"], "Old Greymane"),
+    ("ravensmoor", 7, 74, ["--spawn=old_greymane@50"], "Old Greymane")])
