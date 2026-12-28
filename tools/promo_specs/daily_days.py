@@ -120,3 +120,8 @@ add("2026-12-27", "the oldest werewolf in the woods found me", 3, [
     ("ravensmoor", 5, 74, ["--spawn=old_greymane@50"], "Old Greymane"),
     ("ravensmoor", 6, 74, ["--spawn=old_greymane@50"], "Old Greymane"),
     ("ravensmoor", 7, 74, ["--spawn=old_greymane@50"], "Old Greymane")])
+add("2026-12-28", "a triceratops herd charged my skeletons", 3, [
+    ("great_plain", 7, 72, ["--spawn=horncharger@50x4,clubtail@50x2"], "hornchargers hitting the front line, longnecks behind"),
+    ("great_plain", 4, 77, ["--spawn=horncharger@50x4,clubtail@50x2"], "hornchargers (at 72 they stood under the hook text)"),
+    ("great_plain", 7, 78, ["--spawn=horncharger@50x4,clubtail@50x2"], "later in the first run"),
+    ("great_plain", 6, 78, ["--spawn=horncharger@50x4,clubtail@50x2"], "a clubtail and hornchargers (seed 5 showed none)")])
