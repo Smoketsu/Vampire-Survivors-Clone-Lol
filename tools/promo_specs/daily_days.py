@@ -125,3 +125,8 @@ add("2026-12-28", "a triceratops herd charged my skeletons", 3, [
     ("great_plain", 4, 77, ["--spawn=horncharger@50x4,clubtail@50x2"], "hornchargers (at 72 they stood under the hook text)"),
     ("great_plain", 7, 78, ["--spawn=horncharger@50x4,clubtail@50x2"], "later in the first run"),
     ("great_plain", 6, 78, ["--spawn=horncharger@50x4,clubtail@50x2"], "a clubtail and hornchargers (seed 5 showed none)")])
+add("2026-12-29", "centaurs and the wolves of rome hunt together", 3, [
+    ("ilion", 6, 72, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "a column of wolves of Rome and centaur archers coming down on the necromancer"),
+    ("ilion", 4, 74, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "centaur archers and wolves of Rome"),
+    ("ilion", 5, 74, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "centaur archers and wolves of Rome"),
+    ("ilion", 6, 78, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "later in the first run (on olympus the pack stayed off screen)")])
