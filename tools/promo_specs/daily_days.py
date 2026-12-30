@@ -130,3 +130,4 @@ add("2026-12-29", "centaurs and the wolves of rome hunt together", 3, [
     ("ilion", 4, 74, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "centaur archers and wolves of Rome"),
     ("ilion", 5, 74, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "centaur archers and wolves of Rome"),
     ("ilion", 6, 78, ["--spawn=centaur_archer@50x6,wolf_of_rome@50x6"], "later in the first run (on olympus the pack stayed off screen)")])
+# 2026-12-30 (spin-off, not an add(): Ossuary Tactics, "my skeletons vs hell's king and queen", Lilith / the Morning Star in two bands; spec daily/2026-12-30.json; board "acts89" at strengths 1e7 / 2e7 for waves 260 / 270 gives 10 s fights on the reworked game, Dec 2026)
