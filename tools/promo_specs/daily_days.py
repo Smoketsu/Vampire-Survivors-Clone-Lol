@@ -136,3 +136,8 @@ add("2026-12-31", "the countdown hits zero and the sky falls", 3, [
     ("last_day", 6, 1199, [], "0:00, the Extinction's white-out begins"),
     ("last_day", 6, 1204.5, [], "the white-out ends and the Fossil Host rises"),
     ("last_day", 4, 1206, [], "the Fossil Host, another run")])
+add("2027-01-01", "my undead army has its own ufos", 3, [
+    ("graveyard", 9, 420, ["--policy=summon", "--classes=ghost_saucer"], "ghost saucers"),
+    ("crimson_march", 9, 420, ["--policy=summon", "--classes=ghost_saucer"], "ghost saucers"),
+    ("sanctum", 9, 420, ["--policy=summon", "--classes=ghost_saucer"], "ghost saucers"),
+    ("ravensmoor", 9, 420, ["--policy=summon", "--classes=ghost_saucer"], "ghost saucers")])
